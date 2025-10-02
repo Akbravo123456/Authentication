@@ -1,0 +1,15 @@
+# IDE and OS files
+.idea/
+.vscode/
+*.DS_Store
+
+# Environment variables
+# Ignore .env files in all subdirectories
+**/.env
+
+# Dependencies
+# Ignore node_modules in all subdirectories
+**/node_modules
+
+# Build output
+/frontend/dist
